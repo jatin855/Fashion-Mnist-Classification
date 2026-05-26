@@ -1,0 +1,52 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.ipynb_checkpoints/
+
+venv/
+env/
+ENV/
+.venv/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.log
+
+tmp/
+temp/
+
+.pytest_cache/
+.mypy_cache/
+
+build/
+dist/
+*.egg-info/
+
+.env
+
+.matplotlib/
+
+torch_compile_debug/
+
+# data/
+
+# *.pth
+# *.pt
+
+# outputs/
+
+# assets/
+
+*.ipynb~
+
+*.swp
+*.swodata/
+*.csv
+__pycache__/
+*.ipynb_checkpoints

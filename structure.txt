@@ -1,0 +1,28 @@
+fashion-mnist-pytorch/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── LICENSE
+│
+├── notebooks/
+│   └── fmnist_model_training_pipeline.ipynb
+│
+├── models/
+│   ├── Fashion_model_weights.pth
+│   └── Fashion_model.pth
+│
+├── src/
+│   ├── model.py
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── dataset.py
+│   └── utils.py
+│
+├── outputs/
+│   ├── training_curves.png
+│   ├── confusion_matrix.png
+│   └── sample_predictions.png
+│
+└── assets/
+    └── architecture.png

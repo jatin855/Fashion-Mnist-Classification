@@ -1,0 +1,21 @@
+Input Layer:
+784 features (28×28 flattened)
+
+Hidden Layer 1:
+128 neurons
+Linear + ReLU + Dropout(0.2)
+
+Hidden Layer 2:
+64 neurons
+Linear + ReLU + Dropout(0.2)
+
+Output Layer:
+10 neurons
+Raw logits (CrossEntropyLoss)
+
+Optimizer:
+Adam (lr=0.01, wd=1e-5)
+
+Normalization:
+Pixel values scaled to [0,1]
+using /255.0
